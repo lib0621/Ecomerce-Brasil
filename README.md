@@ -1,5 +1,29 @@
 # Análisis de E-Commerce Brasileño – Dataset Olist (ES / EN)
 
+---
+
+### 🇪🇸 Español
+- [Descripción del Proyecto](#descripción-del-proyecto)
+- [Exploración y Limpieza de Datos (Jupyter Notebook)](#exploración-y-limpieza-de-datos-jupyter-notebook)
+- [Modelo de Datos y Arquitectura](#modelo-de-datos-y-arquitectura)
+- [Dashboards en Power BI](#dashboards-en-power-bi)
+  - [Dashboard de Ventas – Overview (2016–2018)](#1-dashboard-de-ventas--overview-20162018)
+  - [Freight % of Sales by Product Category](#2-freight--of-sales-by-product-category)
+- [Principales Aprendizajes](#principales-aprendizajes)
+- [Herramientas Utilizadas](#herramientas-utilizadas)
+
+### 🇬🇧 English
+- [Project Overview](#project-overview)
+- [Data Exploration & Cleaning (Jupyter Notebook)](#data-exploration--cleaning-jupyter-notebook)
+- [Data Model & Architecture](#data-model--architecture)
+- [Power BI Dashboards](#power-bi-dashboards)
+  - [Sales Overview Dashboard (2016–2018)](#1-sales-overview-dashboard-20162018)
+  - [Freight % of Sales by Product Category](#2-freight--of-sales-by-product-category-1)
+- [Key Learnings](#key-learnings)
+- [Tools & Technologies](#tools--technologies)
+
+---
+
 ## Español
 
 ### Descripción del Proyecto
