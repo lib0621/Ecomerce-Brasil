@@ -90,8 +90,6 @@ Este dashboard se enfoca en el impacto logístico de los costos de envío.
 
 ---
 
----
-
 ## English
 
 ### Project Overview
