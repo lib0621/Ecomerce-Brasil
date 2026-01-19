@@ -2,7 +2,7 @@
 
 ---
 
-### Español
+### [Español](#Español)
 - [Descripción del Proyecto](#descripción-del-proyecto)
 - [Exploración y Limpieza de Datos (Jupyter Notebook)](#exploración-y-limpieza-de-datos-jupyter-notebook)
 - [Modelo de Datos y Arquitectura](#modelo-de-datos-y-arquitectura)
@@ -12,7 +12,7 @@
 - [Principales Aprendizajes](#principales-aprendizajes)
 - [Herramientas Utilizadas](#herramientas-utilizadas)
 
-### English
+### [English](#English)
 - [Project Overview](#project-overview)
 - [Data Exploration & Cleaning (Jupyter Notebook)](#data-exploration--cleaning-jupyter-notebook)
 - [Data Model & Architecture](#data-model--architecture)
